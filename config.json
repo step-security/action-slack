@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "8398a7/action-slack",
+    "synced_tag": "v3.19.0",
+    "synced_commit": "77eaa4f1c608a7d68b38af4e3f739dcd8cba273e",
+    "archived": true
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "all"
+  }
+}
